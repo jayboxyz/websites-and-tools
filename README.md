@@ -267,6 +267,7 @@
 
 - [特殊符号大全](https://www.ifreesite.com/typing/keyboard-symbols.htm)
 - [特殊字符大全](http://xh.5156edu.com/page/18466.html)
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 - [罗马数字](<http://w3.iams.sinica.edu.tw/lab/wbtzeng/labtech/roman_number.htm>)【 `I, 1`、`II, 2`、`III, 3`、`IV, 4`、`V, 5`、`VI, 6`、`VII, 7`、`VIII, 8`、`IX, 9`、 `X, 10`、`XI，`】
 
 **Latex公式编辑：**
