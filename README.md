@@ -309,6 +309,8 @@
 - [站长工具 - 站长之家](<http://tool.chinaz.com/>)
   - [调色板](<http://tool.chinaz.com/Tools/onlinecolor.aspx>)
 - [codelf](https://unbug.github.io/codelf)【写代码给变量命名比较纠结，可以试试这个】
+- [号码通查](https://zangxixitech.cn/)【中国大陆号码标记查询免费，标记清除按次收费并跳转合作方处理】
+- [号通查](https://524900.xyz/)【号码二要素与法人号码核验的提交前预检工具，检查姓名、手机号及法人核验资料格式并提供核验指引，不做一致性结论】
 
 **编程学习网站：** 
 
